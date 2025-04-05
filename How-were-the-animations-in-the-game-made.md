@@ -19,4 +19,9 @@ Ask ChatGPT to write a little python program that can record a part of the scree
 <img width="1039" alt="spejderWalking" src="https://github.com/user-attachments/assets/3fc3723a-2047-4842-894e-feab0653cc17" />
 
 Example 5: How to make the spacecrafts start the engines, hover and zoom out towards the distance
-Find an image with objects ind here spacecrafts. Cut them out using the 
+Find an image with objects you will like to turn into e.g. moving objects. This image e.g. has four spacecraft that could take of and zoom through the gate  at the end of the hanger:
+
+
+
+
+
