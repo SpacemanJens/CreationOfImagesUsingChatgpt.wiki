@@ -3,7 +3,7 @@ When hovering the small images on this page: https://spacemanjens.github.io/star
 Her are some examples of how to do animations using a MAC:
 
 Example 1: How to animate sparking water
-Cut out the water part of the image you want to animate. Drag the image of water into the Photos program. Edit and choose Clean up. Remove small sparkles from different places in the water using the Clean up tool and same the image. Reset at repeat 100 times. Display the images in a loop and show them on top of the part you cut out.   
+Cut out the water part of the image you want to animate. Drag the image of water into the Photos program. Edit and choose Clean up. Remove small sparkles from different places in the water using the Clean up tool (just mark them with the marker) and save the image. Reset at repeat 100 times. Display the images in a loop and show them on top of the part you cut out.   
 <img width="766" alt="glitteringWater" src="https://github.com/user-attachments/assets/7278b16c-4efb-4a1b-93cf-d5cf8f285aa8" />
 
 Example 2: How to animate a pulsating warp gate
@@ -20,9 +20,8 @@ Ask ChatGPT to write a little python program that can record a part of the scree
 
 Example 5: How to make the spacecrafts start the engines, hover and zoom out towards the distance
 Find an image with objects you will like to turn into e.g. moving objects. This image e.g. has four spacecraft that could take of and zoom through the gate  at the end of the hanger:
-
 ![spacecraftHanger](https://github.com/user-attachments/assets/97b7081d-372b-42a9-a14b-c4714afbc852)
-
+Cut each of the four middle spacecrafts out using the lasso selection in the Preview program and save them so they are stored in their own images. Afterwards paste the image of the hanger into the Photo program and remove the four spacecrafts using the clean up tool (just paint over them with the marker and they will be removed). Now ask copilot to make the code for the animation and they will lift op and zoom into the distance.   
 
 
 
