@@ -22,6 +22,8 @@ Ask ChatGPT to write a little python program that can record a part of the scree
 
 See the animation here: https://spacemanjens.github.io/startpageV1/index.html?v=1 (hover the image above the left most image and wait 20 seconds to see the spider crawl up to the warp gate)
 
+Here is a little description of how i made the recording of single frames for part of the screen work: https://github.com/SpacemanJens/CreationOfImagesUsingChatgpt/wiki/Python-code-for-recording-part-of-the-screen-and-storing-it-as-still-images
+
 Example 5: How to make the spacecrafts start the engines, hover and zoom out towards the distance
 Find an image with objects you will like to turn into e.g. moving objects. This image e.g. has four spacecraft that could take of and zoom through the gate  at the end of the hanger:
 ![spacecraftHanger](https://github.com/user-attachments/assets/19b007a3-e1c9-4344-9eeb-c43b1782e983)
