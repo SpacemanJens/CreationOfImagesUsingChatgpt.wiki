@@ -1,7 +1,9 @@
 This is very tricky to make work, but even I had no experience with python ChatGPT just explained what to install and how to run it (on a MAC)
 
 I needed to do something like this to install the recording library:
-`import cv2
+
+`
+import cv2
 import numpy as np
 import mss
 import os
@@ -73,4 +75,5 @@ with mss.mss() as sct:
 
 # Close OpenCV windows
 cv2.destroyAllWindows()
-print(f"Recording complete. Frames saved in 'frames' folder.")`
+print(f"Recording complete. Frames saved in 'frames' folder.")
+`
