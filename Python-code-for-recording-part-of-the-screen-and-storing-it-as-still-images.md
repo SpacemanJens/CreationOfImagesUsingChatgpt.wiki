@@ -1,17 +1,7 @@
 This is very tricky to make work, but even I had no experience with python ChatGPT just explained what to install and how to run it (on a MAC)
 
 I needed to do something like this to install the recording library:
-Cd opencv
-source myenv/bin/activate
-pip install mss
-python -c "import mss; print(mss.__version__)"
-python3 record_screen3.py
-
-This is howto start the recording
-cd Documents/opencv1/ && source myenv/bin/activate && pip install mss &&python3 record_screen.py
-
-Paste this code into file e.g. named record_screen.py in a folder called opencv1
-import cv2
+`import cv2
 import numpy as np
 import mss
 import os
@@ -83,4 +73,4 @@ with mss.mss() as sct:
 
 # Close OpenCV windows
 cv2.destroyAllWindows()
-print(f"Recording complete. Frames saved in 'frames' folder.")
+print(f"Recording complete. Frames saved in 'frames' folder.")`
