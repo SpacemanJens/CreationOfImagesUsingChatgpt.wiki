@@ -12,8 +12,9 @@ After some ChatGPT guidance this is how my folder structure looks:
 <img width="196" alt="contentOfTheFolderWithPythonRecordingProgram" src="https://github.com/user-attachments/assets/cd72cadb-f6b1-416a-849f-0c88dd23636b" />
 
 To record i run this command: 
+```
 cd Documents/opencv1/ && source myenv/bin/activate && pip install mss &&python3 record_screen.py
-
+```
 Paste this code into a file called record_screen.py and place it in the opencv folder:  
 ```
 import cv2
