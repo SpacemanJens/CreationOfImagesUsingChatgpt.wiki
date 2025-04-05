@@ -18,10 +18,13 @@ Find a nice looking animation of a spider on Youtube: https://youtu.be/NV8a4QJfH
 Ask ChatGPT to write a little python program that can record a part of the screen and save each frame as a still image. Record the part of the screen where Youtube shows the animation. Open every single frame in the Preview program and use the Magic Instant Alpha (Magic removal tool) to remove the background of the image. Display the images in a loop. Adjust the size of the images so that et e.g. looks like ti is climbing up of a slope.    
 <img width="1039" alt="spejderWalking" src="https://github.com/user-attachments/assets/3fc3723a-2047-4842-894e-feab0653cc17" />
 
+See the animation here: https://spacemanjens.github.io/startpageV1/index.html?v=1 (hover the most left small image)
+
 Example 5: How to make the spacecrafts start the engines, hover and zoom out towards the distance
 Find an image with objects you will like to turn into e.g. moving objects. This image e.g. has four spacecraft that could take of and zoom through the gate  at the end of the hanger:
-![spacecraftHanger](https://github.com/user-attachments/assets/97b7081d-372b-42a9-a14b-c4714afbc852)
+![spacecraftHanger](https://github.com/user-attachments/assets/19b007a3-e1c9-4344-9eeb-c43b1782e983)
+
 Cut each of the four middle spacecrafts out using the lasso selection in the Preview program and save them so they are stored in their own images. Afterwards paste the image of the hanger into the Photo program and remove the four spacecrafts using the clean up tool (just paint over them with the marker and they will be removed). Now ask copilot to make the code for the animation and they will lift op and zoom into the distance.   
-
-
+See the animation here: https://spacemanjens.github.io/startpageV1/index.html?v=1 (hover the most left small image)
+See class ImageIndex10Manager and HangarSpacecraft here: https://spacemanjens.github.io/startpageV1/library.js
 
