@@ -10,4 +10,8 @@ Example 2: How to animate a pulsating warp gate
 Cut out the warp gate part of the image you want to animate. On a MAC drag the image of the warp gate into the Photos program. Edit and choose change the Hue value 10% for the two most distinct colours. Save a version of the image every time the Hue value has been change by 10%. Open each of the images in Preview (Mac), cut out the same part of the images using elliptical selection paste it into a new image to make the background outside the ellipse transparent. Display the images in the order from 0 til 10 and then back again from 10 to 0 and show them on top of the part you cut out.
 <img width="873" alt="polsatingWarpGate" src="https://github.com/user-attachments/assets/4926132b-5594-431b-944b-8cacfd7afffa" />
 
+Example 3: How to make a moving spider
+Find a nice looking animation of a spider on Youtube: https://youtu.be/NV8a4QJfHVg?si=cysn3o3onVYkq73Z
+Ask ChatGPT to write a little python program that can record a part of the screen and save each frame as a still image. Record the part of the screen where Youtube shows the animation. Open every single frame in the Preview program (Mac) and use the Magic Instant Alpha (Magic removal tool) to remove the background of the image. Display the images in a loop. Adjust the size of the images so that et e.g. looks like ti is climbing up of a slope.    
+<img width="1039" alt="spejderWalking" src="https://github.com/user-attachments/assets/3fc3723a-2047-4842-894e-feab0653cc17" />
 
